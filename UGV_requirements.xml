@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<requirements>
+  <requirement id="1015" name="UGV_Functional_Reqts" status="Draft" typeId="5~4407" version="2" priority="Should have" typeName="Requirement" categories="Functional">
+    <requirement id="1035" name="Terrain" status="Draft" typeId="5~4407" version="2" priority="Must have" typeName="Requirement">
+      <requirement id="1036" name="Stairs" status="Draft" typeId="5~4407" version="2" priority="Should have" typeName="Requirement"/>
+      <requirement id="1037" name="Grades" status="Draft" typeId="5~4407" version="2" priority="Must have" typeName="Requirement"/>
+      <requirement id="1038" name="Loose Sand and Gravel" status="Draft" typeId="5~4407" version="2" priority="Must have" typeName="Requirement"/>
+      <requirement id="1039" name="Water" status="Draft" typeId="5~4407" version="2" priority="Must have" typeName="Requirement"/>
+    </requirement>
+    <requirement id="1040" name="Autonomy" status="Draft" typeId="5~4407" version="2" priority="Must have" typeName="Requirement"/>
+    <requirement id="1041" name="Control" status="Draft" typeId="5~4407" version="2" priority="Must have" typeName="Requirement"/>
+    <requirement id="1042" name="Damage Resistance" status="Draft" typeId="5~4407" version="2" priority="Should have" typeName="Requirement"/>
+  </requirement>
+  <requirement id="1016" name="UGV_Performance_Reqts" status="Draft" typeId="5~4407" version="2" priority="Should have" typeName="Requirement">
+    <requirement id="1018" name="Weight" status="Draft" typeId="5~4407" version="2" priority="Should have" typeName="Requirement"/>
+    <requirement id="1019" name="Speed" status="Draft" typeId="5~4407" version="2" priority="Nice to have" typeName="Requirement"/>
+    <requirement id="1020" name="Endurance" status="Draft" typeId="5~4407" version="2" priority="Should have" typeName="Requirement"/>
+    <requirement id="1021" name="Range" status="Draft" typeId="5~4407" version="2" priority="Must have" typeName="Requirement"/>
+    <requirement id="1022" name="Turning Radius" status="Draft" typeId="5~4407" version="2" priority="Nice to have" typeName="Requirement"/>
+  </requirement>
+  <requirement id="1017" name="UGV_Payload_Reqts" status="Draft" typeId="5~4407" version="3" priority="Should have" typeName="Requirement" categories="Integration">
+    <requirement id="1043" name="Modularity" status="Draft" typeId="5~4407" version="2" priority="Should have" typeName="Requirement"/>
+    <requirement id="1044" name="Manipulator Suites" status="Waiting for approval" typeId="5~4407" version="3" priority="Should have" typeName="Requirement"/>
+    <requirement id="1045" name="Weapons Payload" status="Draft" typeId="5~4407" version="2" priority="Should have" typeName="Requirement">
+      <requirement id="2891" name="Weapons Pkg 01" status="New" typeId="5~4407" version="1" priority="Unset" typeName="Requirement"/>
+      <requirement id="2892" name="Weapons Pkg 02" status="New" typeId="5~4407" version="1" priority="Unset" typeName="Requirement"/>
+      <requirement id="2893" name="Weapons Pkg 03" status="New" typeId="5~4407" version="1" priority="Unset" typeName="Requirement"/>
+      <requirement id="2894" name="Weapons Pkg 04" status="New" typeId="5~4407" version="1" priority="Unset" typeName="Requirement"/>
+      <requirement id="2895" name="Weapons Pkg 06" status="New" typeId="5~4407" version="1" priority="Unset" typeName="Requirement"/>
+      <requirement id="2896" name="Weapons Pkg 07" status="New" typeId="5~4407" version="1" priority="Unset" typeName="Requirement"/>
+      <requirement id="2897" name="Weapons Pkg 08" status="New" typeId="5~4407" version="1" priority="Unset" typeName="Requirement"/>
+      <requirement id="2898" name="Weapons Pkg 09" status="New" typeId="5~4407" version="1" priority="Unset" typeName="Requirement"/>
+      <requirement id="2899" name="Weapons Pkg 10" status="New" typeId="5~4407" version="1" priority="Unset" typeName="Requirement"/>
+      <requirement id="2900" name="Weapons Pkg 11" status="New" typeId="5~4407" version="1" priority="Unset" typeName="Requirement"/>
+      <requirement id="2901" name="Weapons Pkg 12" status="New" typeId="5~4407" version="1" priority="Unset" typeName="Requirement"/>
+      <requirement id="2902" name="Weapons Pkg 13" status="New" typeId="5~4407" version="1" priority="Unset" typeName="Requirement"/>
+      <requirement id="2903" name="Weapons Pkg 14" status="New" typeId="5~4407" version="1" priority="Unset" typeName="Requirement"/>
+      <requirement id="2904" name="Weapons Pkg 15" status="New" typeId="5~4407" version="1" priority="Unset" typeName="Requirement"/>
+      <requirement id="2905" name="Weapons Pkg 16" status="New" typeId="5~4407" version="1" priority="Unset" typeName="Requirement"/>
+      <requirement id="2906" name="Weapons Pkg 17" status="New" typeId="5~4407" version="1" priority="Unset" typeName="Requirement"/>
+      <requirement id="2907" name="Weapons Pkg 18" status="New" typeId="5~4407" version="1" priority="Unset" typeName="Requirement"/>
+      <requirement id="2908" name="Weapons Pkg 19" status="New" typeId="5~4407" version="1" priority="Unset" typeName="Requirement"/>
+      <requirement id="2909" name="Weapons Pkg 20" status="New" typeId="5~4407" version="1" priority="Unset" typeName="Requirement"/>
+      <requirement id="2910" name="Weapons Pkg 21" status="New" typeId="5~4407" version="1" priority="Unset" typeName="Requirement"/>
+      <requirement id="2911" name="Weapons Pkg 05" status="New" typeId="5~4407" version="1" priority="Unset" typeName="Requirement"/>
+    </requirement>
+    <requirement id="1046" name="Keepout Zones" status="Draft" typeId="5~4407" version="2" priority="Should have" typeName="Requirement"/>
+    <requirement id="1047" name="Sensor Suites" status="Waiting for approval" typeId="5~4407" version="2" priority="Should have" typeName="Requirement">
+      <requirement id="1048" name="HiRes Video" status="Draft" typeId="5~4407" version="2" priority="Should have" typeName="Requirement"/>
+      <requirement id="1049" name="IR Camera" status="Draft" typeId="5~4407" version="2" priority="Should have" typeName="Requirement"/>
+      <requirement id="1050" name="CBRN Suites" status="Draft" typeId="5~4407" version="2" priority="Nice to have" typeName="Requirement"/>
+    </requirement>
+  </requirement>
+</requirements>
